@@ -1,0 +1,25 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background: linear-gradient(to right, blue, pink);
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 1.3rem 0rem;
+}
+
+nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.auth {
+  display: flex;
+  gap: 2rem;
+}
